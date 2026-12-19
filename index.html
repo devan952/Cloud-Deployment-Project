@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Deployment Project</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background: #2563eb;
+            padding: 25px;
+        }
+
+        .container {
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 500px;
+            border-radius: 12px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            padding: 20px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Cloud Deployment Project</h1>
+        <p>Infrastructure Management System</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Welcome to Cloud Deployment</h2>
+            <p>This is a simple cloud deployment application.</p>
+            <p>Our project includes infrastructure,
+            backup and monitoring.</p>
+
+            <button onclick="checkStatus()">
+                Check Server Status
+            </button>
+
+            <h3 id="status">Status: Waiting...</h3>
+        </div>
+
+        <div class="card">
+            <h2>Project Features</h2>
+            <p>Infrastructure as Code</p>
+            <p>Backup Management</p>
+            <p>Monitoring and Alerts</p>
+            <p>Failure Recovery Runbook</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Cloud Deployment Project - 2026</p>
+    </footer>
+
+    <script>
+        function checkStatus() {
+            document.getElementById("status").innerHTML =
+                "Status: Application Running Successfully!";
+        }
+    </script>
+
+</body>
+</html>
