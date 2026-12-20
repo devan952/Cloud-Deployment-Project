@@ -39,3 +39,9 @@ Refer to runbook.md for recovery procedures.
 Author
 
 Cloud Deployment Project – UpStartInterns Task 04
+## Project Documentation
+
+- [Cloud Architecture](architecture.md)
+- [Monitoring Plan](monitoring.md)
+- [Deployment Runbook](runbook.md)
+- [Backup Plan](backup.md)
