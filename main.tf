@@ -9,7 +9,7 @@ terraform {
 }
 
 provider "aws" {
-  region = "ap-south-1"
+  region = var.aws_region
 }
 
 data "aws_ami" "amazon_linux" {
@@ -29,19 +29,11 @@ data "aws_ami" "amazon_linux" {
 
 resource "aws_instance" "cloud_server" {
   ami           = data.aws_ami.amazon_linux.id
-  instance_type = "t2.micro"
+  instance_type = var.instance_type
 
   tags = {
     Name        = "Cloud-Deployment-Server"
-    Environment = "Development"
-    Project     = "Task-04"
+    Environment = var.environment
+    Project     = var.project_name
   }
-}
-
-output "server_instance_id" {
-  value = aws_instance.cloud_server.id
-}
-
-output "server_public_ip" {
-  value = aws_instance.cloud_server.public_ip
 }
