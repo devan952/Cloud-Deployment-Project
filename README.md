@@ -86,5 +86,4 @@ This project demonstrates deploying an AWS EC2 instance using Terraform Infrastr
 ## Cleanup
 Run terraform destroy to remove the created infrastructure.
 
-## Author
-Devan N
+
